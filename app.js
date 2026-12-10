@@ -1,7 +1,8 @@
 
-// Mock data
+// Mock data (hard coded since we are doing frontend only)
 const stops = ["Student Union", "Library", "Parking Lot A", "Engineering Building"];
 
+//Mock data for the shuttles
 const shuttles = [
     { id: "A", name: "Shuttle A", eta: 5, spaces: 2, ramp: true },
     { id: "B", name: "Shuttle B", eta: 8, spaces: 0, ramp: true },
